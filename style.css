@@ -1,0 +1,23 @@
+@font-face{font-family:B612;src:url(b612-400.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:B612;src:url(b612-700.woff2) format("woff2");font-weight:700;font-display:swap}
+:root{--navy:#12294a;--ink:#14233b;--soft:#4c5d78;--paper:#edf2fa;--line:#c5d1e4;--cyan:#38d9f5;--amber:#f5d54a}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.6 B612,system-ui,sans-serif}
+a{color:#0b5c8a;text-underline-offset:3px}a:focus-visible{outline:3px solid var(--cyan);outline-offset:3px}
+.in{width:min(1080px,100% - 40px);margin-inline:auto}
+.top{background:var(--navy);color:#fff}
+.bar{display:flex;align-items:center;gap:12px;padding:18px 0}.bar img{width:36px;height:36px}.bar a{color:#fff;text-decoration:none}.bar b{font-size:19px;margin-right:auto}.bar nav a:hover{text-decoration:underline}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) 270px;gap:56px;align-items:end;padding-top:40px}
+.hero div{padding-bottom:64px}
+h1{font-size:clamp(34px,5.4vw,56px);line-height:1.12;margin:0 0 20px;text-wrap:balance}
+.hero p{font-size:19px;max-width:34em;margin:0;color:#d6e1f2}
+.phone{display:block;width:100%;height:auto;border-radius:26px;border:7px solid #060d18}
+.hero .phone{border-bottom:0;border-radius:26px 26px 0 0;height:430px;object-fit:cover;object-position:top}
+h2{font-size:27px;line-height:1.25;margin:0 0 12px}h3{font-size:18px;margin:0 0 4px}
+.row{display:grid;grid-template-columns:240px minmax(0,1fr);gap:56px;align-items:center;padding:64px 0;border-bottom:1px solid var(--line)}
+.row.flip{grid-template-columns:minmax(0,1fr) 240px}.row p{max-width:36em;margin:0 0 14px}
+.facts{padding:56px 0;display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:32px 48px}.facts p{margin:0;color:var(--soft)}
+.warn{background:var(--amber);color:#2b2300;padding:20px 0}.warn p{margin-block:0}
+footer{padding:36px 0 56px;color:var(--soft);font-size:15px}footer p{margin:0 0 6px}
+.doc{padding:52px 0 24px;max-width:720px}.doc h1{font-size:40px}.doc h2{font-size:22px;margin:36px 0 8px}.doc li{margin-bottom:8px}
+@media(max-width:760px){.hero,.row,.row.flip{grid-template-columns:minmax(0,1fr);gap:28px}.hero div{padding-bottom:0}.phone{width:230px;margin-inline:auto}.hero .phone{height:320px}.row{padding:44px 0}.row .phone{order:2}}
